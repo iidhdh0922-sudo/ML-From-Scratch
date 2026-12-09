@@ -30,9 +30,9 @@ combination of input features and learnable parameters.
 
 **Simple Linear Regression**
 
-\[
+$$
 \hat{y} = wx + b
-\]
+$$
 
 **Multiple Linear Regression**
 
