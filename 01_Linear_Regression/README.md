@@ -47,8 +47,8 @@ Where:
 
 ### 2.2 Loss Function — Mean Squared Error (MSE)
 
-MSE는 모델이 실제로 예측한 예측값과 해당 데이터의 실제 레이블 값의 차이를
-제곱한 값을 평균한 값이다. 여기서 사용하는 선형 회귀는 이 MSE를 사용한다.
+MSE는 모델의 예측값과 해당 데이터의 실제 레이블 값의 차이를
+제곱한 뒤, 모든 학습 데이터에 대해 평균을 계산한 값이다. 여기서 사용하는 선형 회귀는 이 MSE를 사용한다.
 
 $$
 J(w,b)=\frac{1}{m}\sum_{i=1}^{m}(\hat{y}^{(i)}-y^{(i)})^2
@@ -60,4 +60,36 @@ Where:
 - $y^{(i)}$: Actual value of the i-th sample
 - $J(w,b)$: Mean Squared Error
 
-이 함수의 목적은 손실함수를 최소화 하는 최적의 파라미터 $w$와 $b$를 찾는 것이다.
+손실함수의 목적은 MSE를 최소화 하는 최적의 파라미터 $w$와 $b$를 찾는 것이다.
+
+
+
+### 2.3 Gradient Descent
+
+Gradient Descent is an optimization algorithm that minimizes
+the loss function by iteratively updating model parameters.
+
+The parameters are updated in the opposite direction of the
+gradient, which indicates the direction of the steepest increase.
+
+**Parameter Update**
+
+$$
+w := w - \alpha \frac{\partial J}{\partial w}
+$$
+
+$$
+b := b - \alpha \frac{\partial J}{\partial b}
+$$
+
+Where:
+- $\alpha$: Learning rate
+- $\frac{\partial J}{\partial w}$: Gradient of the loss with respect to weights
+- $\frac{\partial J}{\partial b}$: Gradient of the loss with respect to bias
+
+
+
+
+
+
+
