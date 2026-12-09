@@ -39,16 +39,16 @@ $$
 $$
 
 Where:
-- \(X\): Input features
-- \(w\): Model weights
-- \(b\): Bias
-- \(\hat{y}\): Predicted value
+- ($X$): Input features
+- ($w$): Model weights
+- ($b$): Bias
+- ($$hat{y}$$): Predicted value
 
 
 ### 2.2 Loss Function — Mean Squared Error (MSE)
 
-The model minimizes the difference between predicted values
-and actual values using Mean Squared Error.
+MSE는 모델이 실제로 예측한 예측값과 해당 데이터의 실제 레이블 값의 차이를
+제곱한 값을 평균한 값이다. 여기서 사용하는 선형 회귀는 이 MSE를 사용한다.
 
 $$
 J(w,b)=\frac{1}{m}\sum_{i=1}^{m}(\hat{y}^{(i)}-y^{(i)})^2
@@ -60,5 +60,4 @@ Where:
 - $y^{(i)}$: Actual value of the i-th sample
 - $J(w,b)$: Mean Squared Error
 
-The objective is to find the optimal parameters $w$ and $b$
-that minimize the loss function.
+이 함수의 목적은 손실함수를 최소화 하는 최적의 파라미터 $w$와 $b$를 찾는 것이다.
