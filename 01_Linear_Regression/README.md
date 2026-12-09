@@ -1,6 +1,5 @@
 # ML-From-Scratch
-Implementing Machine Learning and Deep Learning algorithms from scratch using NumPy and PyTorch.
-
+머신러닝과 딥러닝 알고리즘을 numpy와 pytorch를 이용해 from-scratch로 구현합니다.
 
 # Linear Regression from Scratch
 선형 회귀 모델을 sklearn과 같은 머신러닝 라이브러리를 쓰지 않고, 
@@ -66,11 +65,8 @@ Where:
 
 ### 2.3 Gradient Descent
 
-Gradient Descent is an optimization algorithm that minimizes
-the loss function by iteratively updating model parameters.
-
-The parameters are updated in the opposite direction of the
-gradient, which indicates the direction of the steepest increase.
+경사하강법은 최적화 알고리즘으로, 파라미터를 반복적으로 업데이트하여 손실함수를 최소화한다.
+파라미터는 gradient의 반대 방향으로 업데이트 되며, gradient는 가장 가파르게 증가하는 방향을 나타냅니다.
 
 **Parameter Update**
 
