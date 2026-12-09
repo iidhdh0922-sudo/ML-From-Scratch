@@ -3,18 +3,14 @@ Implementing Machine Learning and Deep Learning algorithms from scratch using Nu
 
 
 # Linear Regression from Scratch
-
-A NumPy-based implementation of Linear Regression
-using Batch Gradient Descent.
+선형 회귀 모델을 sklearn과 같은 머신러닝 라이브러리를 쓰지 않고, 
+numpy만을 사용하여 from-scratch로 구현합니다.
 
 ## 1. Overview
+선형 회귀 모델은 데이터에 가장 적합한 직선을 찾는 알고리즘으로, 
+가중치 w와 편향 b를 최적화하는 것을 목표로 합니다.
 
-This project implements Linear Regression from scratch
-using NumPy, without relying on machine learning libraries
-for model training.
-
-The implementation covers:
-
+이 구현에서는 다음 내용들을 다룹니다.
 - Simple Linear Regression
 - Multiple Linear Regression
 - Batch Gradient Descent
@@ -22,5 +18,30 @@ The implementation covers:
 - Analytical Gradient Calculation
 - Numerical Gradient Checking
 
-The implementation is validated by comparing its
-predictions and parameters with Scikit-learn.
+구현은 예측값과 파라미터 값을 scikit-learn 모델과 비교해 
+검증하였습니다.
+
+## 2. Mathematical Background
+
+### 2.1 Hypothesis Function
+
+Linear Regression predicts the target value using a linear
+combination of input features and learnable parameters.
+
+**Simple Linear Regression**
+
+\[
+\hat{y} = wx + b
+\]
+
+**Multiple Linear Regression**
+
+\[
+\hat{y} = Xw + b
+\]
+
+Where:
+- \(X\): Input features
+- \(w\): Model weights
+- \(b\): Bias
+- \(\hat{y}\): Predicted value
