@@ -216,17 +216,3 @@ $$
 6. Scikit-learn과 직접 구현한 모델의 결과 비교
 
 특히 Proximal Gradient Descent를 적용하여 불필요한 Feature의 가중치를 정확히 0으로 만드는 과정을 구현했습니다.
-
-## 6. Tech Stack
-
-- Python
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Google Colab
-
-## 7. References
-
-- [Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow](https://github.com/ageron/handson-ml3)
-- [Scikit-learn: Lasso](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Lasso.html)
-- [Proximal Algorithms](https://web.stanford.edu/~boyd/papers/prox_algs.html)
