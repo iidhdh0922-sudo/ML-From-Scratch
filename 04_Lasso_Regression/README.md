@@ -71,9 +71,8 @@ L1 Regularization은 절댓값 함수의 특성 때문에 0에서 미분할 수 
 Soft Thresholding Operator는 다음과 같습니다.
 
 $$
-w_{t+1}
-=\operatorname{sign}(w_{\text{temp}})
-\max(|w_{\text{temp}}|-\eta\alpha,0)
+w_{t+1} = \mathrm{sign}(w_{\text{temp}})
+\max(|w_{\text{temp}}|-\eta\alpha, 0)
 $$
 
 이를 통해 가중치의 절댓값이 $\eta\alpha$보다 작으면 해당 가중치를 정확히 0으로 만듭니다.
