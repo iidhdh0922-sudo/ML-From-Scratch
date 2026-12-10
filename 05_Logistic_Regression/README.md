@@ -52,8 +52,7 @@ $$
 Sigmoid의 미분은 다음과 같습니다.
 
 $$
-\frac{d\sigma(z)}{dz}
-=\sigma(z)(1-\sigma(z))
+\frac{d\sigma(z)}{dz} = \sigma(z)(1-\sigma(z))
 $$
 
 ### 2.3 Binary Cross-Entropy
@@ -87,25 +86,20 @@ $$
 Binary Cross-Entropy를 Sigmoid의 출력값으로 미분하면 다음과 같습니다.
 
 $$
-\frac{\partial L}{\partial \hat{y}}
-=
--\frac{y}{\hat{y}}
-+\frac{1-y}{1-\hat{y}}
+\frac{\partial L}{\partial \hat{y}} = -\frac{y}{\hat{y}} + \frac{1-y}{1-\hat{y}}
 $$
 
 Sigmoid의 미분을 적용하면,
 
 $$
-\frac{\partial \hat{y}}{\partial z}
-=\hat{y}(1-\hat{y})
+\frac{\partial \hat{y}}{\partial z} = \hat{y}(1-\hat{y})
 $$
 
 Chain Rule에 의해 다음과 같이 정리됩니다.
 
 $$
 \boxed{
-\frac{\partial L}{\partial z}
-=\hat{y}-y
+\frac{\partial L}{\partial z} = \hat{y}-y
 }
 $$
 
@@ -122,8 +116,7 @@ $$
 따라서,
 
 $$
-\frac{\partial J}{\partial w_j}
-=
+\frac{\partial J}{\partial w_j} =
 \frac{1}{m}\sum_{i=1}^{m}
 (\hat{y}_i-y_i)x_{ij}
 $$
