@@ -336,16 +336,3 @@ sk_model.fit(X_train_scaled, y_train_multi.ravel())
 - Feature Scaling은 정규화의 영향을 Feature 간에 보다 일관되게 적용하는 데 도움이 됩니다.
 - 직접 구현한 모델과 Scikit-learn의 결과를 비교하여 구현의 정확성을 검증했습니다.
 
-## 6. Tech Stack
-
-- Python
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Google Colab
-
-## 7. References
-
-- Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow
-- Scikit-learn Documentation: [Ridge Regression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html)
-
