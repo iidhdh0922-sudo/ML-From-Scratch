@@ -309,11 +309,11 @@ $$
 기본 Threshold인 0.5를 변경하면서 분류 성능을 비교했습니다.
 
 $$
-\hat{y}=
-\begin{cases}
-1 & \hat{p}\geq t\\
-0 & \hat{p}<t
-\end{cases}
+\hat{y} =
+\begin{array}{ll}
+1 & \text{if } \hat{p} \geq t \\
+0 & \text{if } \hat{p} < t
+\end{array}
 $$
 
 여기서 $t$는 Classification Threshold입니다.
@@ -439,17 +439,3 @@ $$
 6. Classification Threshold에 따라 Precision과 Recall이 달라질 수 있습니다.
 7. Confusion Matrix를 통해 TP, TN, FP, FN을 확인할 수 있습니다.
 8. Scikit-learn과 비교하여 직접 구현한 모델의 분류 결과를 검증했습니다.
-
-## 6. Tech Stack
-
-- Python
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Google Colab
-
-## 7. References
-
-- Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow
-- Scikit-learn Documentation: Logistic Regression
-
