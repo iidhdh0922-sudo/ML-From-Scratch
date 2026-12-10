@@ -55,17 +55,13 @@ Bias $b$에는 정규화 항을 적용하지 않습니다.
 손실 함수를 가중치 $w$에 대해 미분하면 다음과 같습니다.
 
 $$
-\frac{\partial J}{\partial w}
-=
-\frac{2}{m}X^T(Xw+b-y)+2\alpha w
+\frac{\partial J}{\partial w} = \frac{2}{m}X^T(Xw+b-y)+2\alpha w
 $$
 
 Bias에 대한 편미분은 다음과 같습니다.
 
 $$
-\frac{\partial J}{\partial b}
-=
-\frac{2}{m}\sum_{i=1}^{m}(\hat{y}^{(i)}-y^{(i)})
+\frac{\partial J}{\partial b} = \frac{2}{m}\sum_{i=1}^{m}(\hat{y}^{(i)}-y^{(i)})
 $$
 
 따라서 Gradient Descent 업데이트 식은 다음과 같습니다.
