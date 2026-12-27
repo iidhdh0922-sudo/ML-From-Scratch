@@ -417,8 +417,3 @@ sk_path = sk_tree.cost_complexity_pruning_path(
 - 동일한 유효 Alpha를 갖는 여러 Subtree의 동시 제거는 별도로 처리하지 않았습니다.
 
 ---
-
-**Implementation:** NumPy  
-**Dataset:** Iris Dataset  
-**Reference:** Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow  
-**Validation:** Scikit-learn
