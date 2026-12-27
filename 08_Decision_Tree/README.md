@@ -392,4 +392,33 @@ sk_path = sk_tree.cost_complexity_pruning_path(
 실험 결과를 네 가지 관점에서 시각화했습니다.
 
 1. **Decision Boundary:** Petal Length와 Petal Width를 기준으로 결정 영역을 시각화했습니다. 나머지 두 Feature는 평균값으로 고정했습니다.
-2. **Decision Tree Structure:** 노드별 분할
+2. **Decision Tree Structure:** 노드별 분할 조건, Gini Impurity, 샘플 수 및 클래스 분포를 확인했습니다.
+3. **Complexity vs Accuracy:** CCP Alpha에 따른 Train/Test Accuracy와 Leaf 개수의 변화를 비교했습니다.
+4. **Cost Complexity Pruning Path:** 가지치기 과정에서 전체 Leaf Impurity와 Leaf 개수가 어떻게 변화하는지 확인했습니다.
+
+## 6. Key Takeaways
+
+1. Decision Tree는 Feature와 Threshold를 선택하여 데이터를 재귀적으로 분할합니다.
+2. Gini Impurity는 노드의 클래스 불순도를 측정하며, Weighted Gini를 최소화하는 방향으로 분할이 이루어집니다.
+3. 트리의 깊이가 깊어지면 훈련 데이터에 과적합될 수 있습니다.
+4. Pre-pruning은 트리 생성 과정에서 복잡도를 제한하고, Post-pruning은 생성된 트리에서 불필요한 가지를 제거합니다.
+5. Cost Complexity Pruning은 예측 Risk와 모델 복잡도 사이의 Trade-off를 조절합니다.
+6. 적절한 가지치기는 모델의 복잡도를 낮추면서 일반화 성능을 향상시킬 수 있습니다.
+7. CCP Alpha Path를 통해 트리의 복잡도와 불순도가 변화하는 과정을 정량적으로 분석할 수 있습니다.
+
+## 7. Limitations
+
+현재 구현은 학습 목적으로 단순화되어 있습니다.
+
+- 클래스 레이블은 0부터 시작하는 연속적인 정수라고 가정합니다.
+- 연속형 Feature를 대상으로 구현했습니다.
+- `min_samples_leaf`는 구현하지 않았습니다.
+- 결측치 및 범주형 Feature 처리는 지원하지 않습니다.
+- 동일한 유효 Alpha를 갖는 여러 Subtree의 동시 제거는 별도로 처리하지 않았습니다.
+
+---
+
+**Implementation:** NumPy  
+**Dataset:** Iris Dataset  
+**Reference:** Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow  
+**Validation:** Scikit-learn
